@@ -1,0 +1,95 @@
+/* ============================================================
+   responsive.css — Mobile & Breakpoint Styles
+   ============================================================ */
+
+/* ---- Tablet (≤ 992px) ---- */
+@media (max-width: 992px) {
+  section { padding: 80px 0; }
+  .hero-heading { font-size: clamp(2.2rem, 6vw, 3.5rem); }
+  .section-title { font-size: clamp(1.7rem, 4vw, 2.6rem); }
+  .portfolio-grid { columns: 2 200px; }
+  .contact-left { padding: 40px 32px; }
+  .contact-right { padding: 40px 32px; }
+  .services-grid { grid-template-columns: 1fr; }
+}
+
+/* ---- Mobile Landscape / Small Tablet (≤ 768px) ---- */
+@media (max-width: 768px) {
+  body { cursor: auto; }
+  .cursor-dot, .cursor-ring { display: none; }
+
+  section { padding: 64px 0; }
+  .navbar { padding: 16px 0; }
+  .navbar-collapse {
+    background: rgba(17,17,17,0.97);
+    backdrop-filter: blur(20px);
+    border-radius: 0 0 16px 16px;
+    padding: 16px 20px 24px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+  .navbar.scrolled .navbar-collapse {
+    background: rgba(245,243,238,0.97);
+  }
+  .navbar.scrolled .navbar-collapse .nav-link { color: var(--dark) !important; }
+  .nav-link { padding: 10px 4px !important; font-size: 0.9rem; }
+  .hero-profile-card { margin-top: 40px; }
+  .hero-desc { font-size: 0.88rem; }
+  .btn-hero-primary, .btn-hero-outline, .btn-ig { 
+    padding: 12px 22px; font-size: 0.8rem; 
+  }
+  .portfolio-grid { columns: 1; }
+  .portfolio-item { margin-bottom: 14px; }
+  .contact-wrap { border-radius: 0; }
+  .contact-left, .contact-right { padding: 36px 24px; }
+  .reel-card { max-height: 420px; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+  .floating-wa { bottom: 22px; right: 22px; width: 50px; height: 50px; font-size: 1.3rem; }
+  .ig-stats { gap: 4px; }
+  .ig-stat-val { font-size: 1rem; }
+  .stats-row { gap: 0; }
+  .stat-num { font-size: 1.2rem; }
+  .before-after-card { padding: 20px; }
+  .ba-row { flex-wrap: wrap; }
+  .ba-label { width: 100%; }
+}
+
+/* ---- Mobile Portrait (≤ 576px) ---- */
+@media (max-width: 576px) {
+  .hero-heading { font-size: 2rem; }
+  .section-title { font-size: 1.7rem; }
+  .hero-eyebrow { font-size: 0.7rem; }
+  .hero-desc { font-size: 0.84rem; }
+  .ig-grid { grid-template-columns: repeat(3,1fr); }
+  .profile-main-card { padding: 28px 20px; }
+  .big-avatar { width: 88px; height: 88px; }
+  .big-avatar-inner { font-size: 2.2rem; }
+  .metric-val { font-size: 1.3rem; }
+  .insight-count { font-size: 1.9rem; }
+  .content-card { padding: 24px 18px; }
+  .contact-left h3 { font-size: 1.7rem; }
+  .services-grid { grid-template-columns: 1fr; }
+  .filter-tabs { gap: 8px; }
+  .filter-btn { padding: 7px 16px; font-size: 0.73rem; }
+  .reel-card { max-height: 380px; }
+  #scroll-progress { height: 2px; }
+  .hero-btns { flex-direction: column; gap: 10px !important; align-items: flex-start; }
+}
+
+/* ---- Very Small Screens (≤ 400px) ---- */
+@media (max-width: 400px) {
+  .hero-heading { font-size: 1.75rem; }
+  .profile-name-main { font-size: 1.1rem; }
+  .hero-profile-card { padding: 20px 16px; }
+  .contact-right { padding: 28px 18px; }
+}
+
+/* ---- High DPI / Retina ---- */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .loader-bar { height: 1.5px; }
+}
+
+/* ---- Reduce Motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  [data-aos] { opacity: 1 !important; transform: none !important; }
+}

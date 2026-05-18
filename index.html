@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- ===== SEO Meta ===== -->
+  <title>Paneri Sarees Porbandar | Social Media Portfolio — @socialwithamin</title>
+  <meta name="description" content="Premium social media management portfolio for Paneri Sarees Porbandar — Luxury Sarees & Ethnic Fashion brand managed by @socialwithamin. Explore Instagram strategy, reels, and content showcase.">
+  <meta name="keywords" content="Paneri Sarees, Porbandar, Social Media Management, Instagram, Luxury Sarees, Ethnic Fashion, socialwithamin">
+  <meta name="author" content="@socialwithamin">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://paneri-sarees-portfolio.vercel.app/">
+
+  <!-- ===== Open Graph / Instagram Sharing ===== -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Paneri Sarees Porbandar | Social Media Portfolio">
+  <meta property="og:description" content="Premium social media management for @paneri_sarees_porbandar — crafted by @socialwithamin">
+  <meta property="og:image" content="assets/images/hero/og-cover.jpg">
+  <meta property="og:url" content="https://paneri-sarees-portfolio.vercel.app/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- ===== Favicon ===== -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>🧣</text></svg>">
+
+  <!-- ===== Google Fonts ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@400;600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- ===== Bootstrap 5 CSS ===== -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- ===== Font Awesome 6 ===== -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- ===== Swiper CSS ===== -->
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- ===== AOS CSS ===== -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- ===== Custom CSS ===== -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!--  PAGE LOADER                                                  -->
+<!-- ============================================================ -->
+<div id="loader">
+  <div class="loader-logo">@<span>socialwith</span>amin</div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+  <div style="font-size:0.72rem;color:rgba(255,255,255,0.3);letter-spacing:0.15em;text-transform:uppercase;margin-top:8px;">Loading Portfolio</div>
+</div>
+
+<!-- ============================================================ -->
+<!--  CUSTOM CURSOR                                               -->
+<!-- ============================================================ -->
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<!-- ============================================================ -->
+<!--  SCROLL PROGRESS BAR                                         -->
+<!-- ============================================================ -->
+<div id="scroll-progress"></div>
+
+<!-- ============================================================ -->
+<!--  FLOATING WHATSAPP BUTTON                                    -->
+<!-- ============================================================ -->
+<a href="https://wa.me/919876543210?text=Hi!%20I%20want%20to%20enquire%20about%20social%20media%20management%20for%20my%20brand."
+   class="floating-wa" target="_blank" rel="noopener" title="Chat on WhatsApp" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- ============================================================ -->
+<!--  LIGHTBOX                                                     -->
+<!-- ============================================================ -->
+<div id="lightbox" role="dialog" aria-modal="true">
+  <button id="lightbox-close" aria-label="Close lightbox">&times;</button>
+  <img id="lightbox-img" src="" alt="Portfolio preview">
+</div>
+
+<!-- ============================================================ -->
+<!--  VIDEO MODAL                                                  -->
+<!-- ============================================================ -->
+<div id="video-modal-overlay" role="dialog" aria-modal="true">
+  <div class="video-modal-inner">
+    <button class="video-modal-close" aria-label="Close video">&times;</button>
+    <div class="video-placeholder">
+      <i class="fab fa-instagram"></i>
+      <span style="font-size:0.88rem;font-family:'Poppins',sans-serif;">Upload your reel video here</span>
+      <span style="font-size:0.72rem;opacity:0.5;">Replace with &lt;video&gt; tag</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!--  NAVBAR                                                       -->
+<!-- ============================================================ -->
+<nav class="navbar navbar-expand-lg" id="main-navbar" aria-label="Main navigation">
+  <div class="container">
+    <!-- Brand -->
+    <a class="navbar-brand" href="#hero">@<span>socialwith</span>amin</a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navMenu"
+            aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav links -->
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav gap-1">
+        <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#reels">Reels</a></li>
+        <li class="nav-item"><a class="nav-link" href="#strategy">Strategy</a></li>
+        <li class="nav-item"><a class="nav-link" href="#insights">Insights</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================================================ -->
+<!--  1. HERO SECTION                                              -->
+<!-- ============================================================ -->
+<section id="hero">
+  <canvas id="particles-canvas" style="position:absolute;inset:0;width:100%;height:100%;"></canvas>
+  <div class="hero-overlay"></div>
+
+  <div class="container position-relative" style="z-index:2;padding-top:100px;">
+    <div class="row align-items-center min-vh-100 py-5">
+
+      <!-- Hero Text -->
+      <div class="col-lg-6 hero-content slide-in-left">
+        <div class="hero-eyebrow">Premium Social Media Portfolio</div>
+
+        <h1 class="hero-heading">
+          Luxury <em>Sarees,</em><br>
+          Digital <em>Excellence.</em>
+        </h1>
+
+        <div class="hero-username">
+          <i class="fab fa-instagram me-2" style="background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;"></i>
+          <span id="typing-text" data-text="@paneri_sarees_porbandar"></span>
+        </div>
+
+        <p class="hero-desc">
+          Premium social media management crafted for <strong style="color:rgba(255,255,255,0.8);">Paneri Sarees Porbandar</strong> — transforming authentic ethnic fashion into a powerful digital brand presence.
+        </p>
+
+        <div class="d-flex flex-wrap gap-3 hero-btns">
+          <a href="#portfolio" class="btn-hero-primary">
+            <i class="fas fa-eye"></i> View Work
+          </a>
+          <a href="#contact" class="btn-hero-outline">
+            <i class="fas fa-paper-plane"></i> Contact Now
+          </a>
+          <a href="https://www.instagram.com/paneri_sarees_porbandar/" target="_blank" rel="noopener" class="btn-ig">
+            <i class="fab fa-instagram"></i> Instagram
+          </a>
+        </div>
+
+        <!-- Mini stats row -->
+        <div class="d-flex gap-4 mt-5">
+          <div>
+            <div style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:1.4rem;color:#fff;">4.3K+</div>
+            <div style="font-size:0.7rem;color:rgba(255,255,255,0.4);text-transform:uppercase;letter-spacing:0.1em;">Followers</div>
+          </div>
+          <div style="width:1px;background:rgba(255,255,255,0.1);"></div>
+          <div>
+            <div style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:1.4rem;color:#fff;">378+</div>
+            <div style="font-size:0.7rem;color:rgba(255,255,255,0.4);text-transform:uppercase;letter-spacing:0.1em;">Posts</div>
+          </div>
+          <div style="width:1px;background:rgba(255,255,255,0.1);"></div>
+          <div>
+            <div style="font-family:'Montserrat',sans-serif;font-weight:800;font-size:1.4rem;color:#fff;">6.2%</div>
+            <div style="font-size:0.7rem;color:rgba(255,255,255,0.4);text-transform:uppercase;letter-spacing:0.1em;">Engagement</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Profile Card -->
+      <div class="col-lg-5 offset-lg-1 slide-in-right">
+        <div class="hero-profile-card">
+          <!-- Top gradient bar -->
+          <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#833ab4,#fd1d1d,#fcb045);border-radius:18px 18px 0 0;"></div>
+
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="profile-avatar-wrap">
+              <div class="profile-avatar-inner">🧣</div>
+            </div>
+            <div>
+              <div class="profile-name">Paneri Sarees</div>
+              <div class="profile-handle">@paneri_sarees_porbandar</div>
+              <div class="profile-niche">🪡 Luxury Sarees · Porbandar</div>
+            </div>
+          </div>
+
+          <div class="ig-stats">
+            <div>
+              <div class="ig-stat-val">378+</div>
+              <div class="ig-stat-label">Posts</div>
+            </div>
+            <div class="ig-stat-divider"></div>
+            <div>
+              <div class="ig-stat-val">4.3K</div>
+              <div class="ig-stat-label">Followers</div>
+            </div>
+            <div class="ig-stat-divider"></div>
+            <div>
+              <div class="ig-stat-val">17</div>
+              <div class="ig-stat-label">Following</div>
+            </div>
+          </div>
+
+          <!-- Story Highlights -->
+          <div class="mt-4 mb-3">
+            <div style="font-size:0.7rem;color:rgba(255,255,255,0.35);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:12px;">Story Highlights</div>
+            <div class="story-highlights">
+              <div class="story-circle"><div class="story-circle-inner">🥻</div></div>
+              <div class="story-circle"><div class="story-circle-inner">✨</div></div>
+              <div class="story-circle"><div class="story-circle-inner">🎨</div></div>
+              <div class="story-circle"><div class="story-circle-inner">💫</div></div>
+              <div class="story-circle"><div class="story-circle-inner">🌸</div></div>
+            </div>
+          </div>
+
+          <!-- Managed by badge -->
+          <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:18px;margin-top:10px;display:flex;align-items:center;justify-content:space-between;">
+            <span style="font-size:0.72rem;color:rgba(255,255,255,0.3);">Managed by</span>
+            <span style="font-family:'Montserrat',sans-serif;font-weight:700;color:var(--accent-light);font-size:0.82rem;">@socialwithamin</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+  </div><!-- /container -->
+
+  <!-- Scroll Indicator -->
+  <div class="scroll-indicator">
+    <div class="scroll-mouse"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--  2. INSTAGRAM PROFILE SHOWCASE                                -->
+<!-- ============================================================ -->
+<section id="profile-showcase">
+  <div class="container position-relative" style="z-index:1;">
+
+    <div class="row mb-5">
+      <div class="col-lg-6">
+        <div class="section-eyebrow" data-aos="fade-right">Instagram Profile</div>
+        <h2 class="section-title" data-aos="fade-right" data-aos-delay="80">
+          The Brand Behind<br>the <em>Feed</em>
+        </h2>
+      </div>
+      <div class="col-lg-5 offset-lg-1 d-flex align-items-end">
+        <p class="section-subtitle" data-aos="fade-left" data-aos-delay="120" style="color:rgba(255,255,255,0.45);">
+          A curated look at the authentic saree brand from the port city of Porbandar — now growing digitally with strategic content management.
+        </p>
+      </div>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Main Profile Card -->
+      <div class="col-lg-4" data-aos="fade-up">
+        <div class="profile-main-card h-100">
+          <div class="big-avatar pulse">
+            <div class="big-avatar-inner">🧣</div>
+          </div>
+          <div class="profile-name-main">Paneri Sarees Porbandar</div>
+          <div class="profile-handle-main">@paneri_sarees_porbandar</div>
+          <div class="profile-bio">
+            🥻 Authentic Luxury Sarees<br>
+            ✨ Ethnic Fashion | Women's Clothing<br>
+            📍 Porbandar, Gujarat<br>
+            🛒 DM to Order | Nationwide Delivery
+          </div>
+
+          <!-- Follow button style -->
+          <div class="d-flex gap-3 mb-4">
+            <a href="https://www.instagram.com/paneri_sarees_porbandar/" target="_blank"
+               style="flex:1;background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);color:#fff;border:none;border-radius:10px;padding:10px;font-family:'Poppins',sans-serif;font-weight:600;font-size:0.82rem;text-align:center;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:6px;">
+              <i class="fab fa-instagram"></i> Follow
+            </a>
+            <button style="flex:1;background:rgba(255,255,255,0.06);color:rgba(255,255,255,0.7);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:10px;font-family:'Poppins',sans-serif;font-weight:600;font-size:0.82rem;">
+              Message
+            </button>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-item">
+              <div class="stat-num" data-count="378" data-suffix="+">0</div>
+              <div class="stat-lbl">Posts</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">4.3K+</div>
+              <div class="stat-lbl">Followers</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num" data-count="17">0</div>
+              <div class="stat-lbl">Following</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Instagram Grid Preview -->
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="profile-main-card h-100">
+          <div style="font-family:'Montserrat',sans-serif;font-weight:700;color:rgba(255,255,255,0.85);font-size:0.9rem;margin-bottom:16px;display:flex;align-items:center;gap:8px;">
+            <i class="fas fa-th" style="color:var(--accent-light);"></i> Posts Preview
+          </div>
+          <div class="ig-grid">
+            <div class="ig-grid-item">
+              <div class="ig-grid-bg"></div>
+              <span style="position:relative;z-index:1;font-size:2rem;">🥻</span>
+              <div class="ig-grid-overlay"><i class="fas fa-heart me-1"></i> 284</div>
+            </div>
+            <div class="ig-grid-item">
+              <div class="ig-grid-bg" style="background:linear-gradient(135deg,#1a1206,#120e04);"></div>
+              <span style="position:relative;z-index:1;font-size:2rem;">✨</span>
+              <div class="ig-grid-overlay"><i class="fas fa-heart me-1"></i> 412</div>
+            </div>
+            <div class="ig-grid-item">
+              <div class="ig-grid-bg" style="background:linear-gradient(135deg,#1a0e06,#120804);"></div>
+              <span style="position:relative;z-index:1;font-size:2rem;">🌸</span>
+              <div class="ig-grid-overlay"><i class="fas fa-heart me-1"></i> 198</div>
+            </div>
+            <div class="ig-grid-item">
+              <div class="ig-grid-bg" style="background:linear-gradient(135deg,#0e1a06,#081204);"></div>
+              <span style="position:relative;z-index:1;font-size:2rem;">💎</span>
+              <div class="ig-grid-overlay"><i class="fas fa-heart me-1"></i> 337</div>
+            </div>
+            <div class="ig-grid-item">
+              <div class="ig-grid-bg" style="background:linear-gradient(135deg,#1a0612,#120408);"></div>
+              <span style="position:relative;z-index:1;font-size:2rem;">🪡</span>
+              <div class="ig-grid-overlay"><i class="fas fa-heart me-1"></i> 521</div>
+            </div>
+            <div class="ig-grid-item">
+              <div class="ig-grid-bg" style="background:linear-gradient(135deg,#06121a,#040812);"></div>
+              <span style="position:relative;z-index:1;font-size:2rem;">🎨</span>
+              <div class="ig-grid-overlay"><i class="fas fa-heart me-1"></i> 276</div>
+            </div>
+            <div class="ig-grid-item">
+              <div class="ig-grid-bg"></div>
+              <span style="position:relative;z-index:1;font-size:2rem;">👑</span>
+              <div class="ig-grid-overlay"><i class="fas fa-heart me-1"></i> 389</div>
+            </div>
+            <div class="ig-grid-item">
+              <div class="ig-grid-bg" style="background:linear-gradient(135deg,#1a1206,#120e04);"></div>
+              <span style="position:relative;z-index:1;font-size:2rem;">🌺</span>
+              <div class="ig-grid-overlay"><i class="fas fa-heart me-1"></i> 462</div>
+            </div>
+            <div class="ig-grid-item">
+              <div class="ig-grid-bg" style="background:linear-gradient(135deg,#0a0a1a,#060612);"></div>
+              <span style="position:relative;z-index:1;font-size:2rem;">💫</span>
+              <div class="ig-grid-overlay"><i class="fas fa-heart me-1"></i> 308</div>
+            </div>
+          </div>
+          <a href="https://www.instagram.com/paneri_sarees_porbandar/" target="_blank"
+             style="display:block;text-align:center;margin-top:16px;font-size:0.78rem;color:rgba(255,255,255,0.35);text-decoration:none;">
+            View all 378+ posts →
+          </a>
+        </div>
+      </div>
+
+      <!-- Engagement Metrics -->
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="row g-3">
+          <div class="col-6">
+            <div class="metric-card">
+              <div class="metric-icon"><i class="fas fa-users"></i></div>
+              <div class="metric-val" data-count="4300" data-suffix="+">0</div>
+              <div class="metric-lbl">Followers</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="metric-card">
+              <div class="metric-icon"><i class="fas fa-heart"></i></div>
+              <div class="metric-val">6.2<span style="font-size:1rem;color:var(--accent-light);">%</span></div>
+              <div class="metric-lbl">Engagement</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="metric-card">
+              <div class="metric-icon"><i class="fas fa-eye"></i></div>
+              <div class="metric-val">12K+</div>
+              <div class="metric-lbl">Monthly Reach</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="metric-card">
+              <div class="metric-icon"><i class="fas fa-video"></i></div>
+              <div class="metric-val">48K+</div>
+              <div class="metric-lbl">Reel Views</div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="metric-card" style="background:linear-gradient(135deg,rgba(138,139,74,0.12),rgba(138,139,74,0.04));border-color:rgba(138,139,74,0.2);">
+              <div style="font-family:'Montserrat',sans-serif;font-weight:700;color:rgba(255,255,255,0.8);font-size:0.88rem;margin-bottom:10px;">
+                <i class="fas fa-map-marker-alt me-2" style="color:var(--accent-light);"></i> Porbandar, Gujarat
+              </div>
+              <div style="font-size:0.78rem;color:rgba(255,255,255,0.4);line-height:1.6;">
+                Serving authentic luxury sarees to fashion-forward women across India. Premium ethnic wear for every occasion.
+              </div>
+              <a href="https://www.instagram.com/paneri_sarees_porbandar/" target="_blank"
+                 style="display:inline-block;margin-top:14px;font-size:0.75rem;color:var(--accent-light);text-decoration:none;font-weight:600;">
+                Visit Profile <i class="fas fa-arrow-right ms-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+  </div><!-- /container -->
+</section>
+
+<!-- ============================================================ -->
+<!--  3. IMAGE PORTFOLIO SECTION                                   -->
+<!-- ============================================================ -->
+<section id="portfolio">
+  <div class="container">
+
+    <div class="row mb-5">
+      <div class="col-lg-7">
+        <div class="section-eyebrow" data-aos="fade-right">Content Gallery</div>
+        <h2 class="section-title" data-aos="fade-right" data-aos-delay="80">
+          Visual Content <em>Portfolio</em>
+        </h2>
+        <p class="section-subtitle" data-aos="fade-right" data-aos-delay="140">
+          A curated showcase of premium content created for Paneri Sarees — from elegant product shots to festive collection reveals.
+        </p>
+      </div>
+    </div>
+
+    <!-- Filters -->
+    <div class="filter-tabs" data-aos="fade-up">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="sarees">Sarees</button>
+      <button class="filter-btn" data-filter="festive">Festive</button>
+      <button class="filter-btn" data-filter="bridal">Bridal</button>
+      <button class="filter-btn" data-filter="everyday">Everyday</button>
+    </div>
+
+    <!-- Masonry Grid -->
+    <div class="portfolio-grid" data-aos="fade-up" data-aos-delay="100">
+
+      <!-- Item 1 -->
+      <div class="portfolio-item" data-category="sarees">
+        <div class="portfolio-img" style="min-height:280px;background:linear-gradient(135deg,#e8d5c4,#d4b896,#c4a07a);font-size:4rem;">🥻</div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-caption">
+            <h6>Pure Silk Banarasi</h6>
+            <p>Festive Collection 2024</p>
+          </div>
+        </div>
+        <div class="portfolio-like"><i class="fas fa-heart me-1" style="color:#ff4d6d;"></i> 412</div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="portfolio-item" data-category="festive">
+        <div class="portfolio-img" style="min-height:200px;background:linear-gradient(135deg,#e8ccd4,#d4a0b0,#c48090);font-size:4rem;">✨</div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-caption">
+            <h6>Navratri Special</h6>
+            <p>Chaniya Choli Collection</p>
+          </div>
+        </div>
+        <div class="portfolio-like"><i class="fas fa-heart me-1" style="color:#ff4d6d;"></i> 687</div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="portfolio-item" data-category="bridal">
+        <div class="portfolio-img" style="min-height:340px;background:linear-gradient(135deg,#ead5b8,#d4b078,#c49050);font-size:4rem;">💍</div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-caption">
+            <h6>Bridal Lehenga</h6>
+            <p>Wedding Season 2024</p>
+          </div>
+        </div>
+        <div class="portfolio-like"><i class="fas fa-heart me-1" style="color:#ff4d6d;"></i> 921</div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="portfolio-item" data-category="sarees">
+        <div class="portfolio-img" style="min-height:220px;background:linear-gradient(135deg,#c8d5e8,#9ab0d0,#7090b8);font-size:4rem;">🪡</div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-caption">
+            <h6>Kanjivaram Classic</h6>
+            <p>Heritage Collection</p>
+          </div>
+        </div>
+        <div class="portfolio-like"><i class="fas fa-heart me-1" style="color:#ff4d6d;"></i> 534</div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="portfolio-item" data-category="everyday">
+        <div class="portfolio-img" style="min-height:190px;background:linear-gradient(135deg,#d5e8d0,#a0c890,#78a870);font-size:4rem;">🌿</div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-caption">
+            <h6>Cotton Soft Sarees</h6>
+            <p>Everyday Elegance</p>
+          </div>
+        </div>
+        <div class="portfolio-like"><i class="fas fa-heart me-1" style="color:#ff4d6d;"></i> 298</div>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="portfolio-item" data-category="festive">
+        <div class="portfolio-img" style="min-height:310px;background:linear-gradient(135deg,#e8d0c8,#d0a098,#c08070);font-size:4rem;">🌺</div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-caption">
+            <h6>Diwali Special</h6>
+            <p>Festival Ready Collection</p>
+          </div>
+        </div>
+        <div class="portfolio-like"><i class="fas fa-heart me-1" style="color:#ff4d6d;"></i> 742</div>
+      </div>
+
+      <!-- Item 7 -->
+      <div class="portfolio-item" data-category="bridal">
+        <div class="portfolio-img" style="min-height:240px;background:linear-gradient(135deg,#d8c8e8,#b0a0d0,#9080c0);font-size:4rem;">👑</div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-caption">
+            <h6>Royal Purple Silk</h6>
+            <p>Luxury Bridal Range</p>
+          </div>
+        </div>
+        <div class="portfolio-like"><i class="fas fa-heart me-1" style="color:#ff4d6d;"></i> 816</div>
+      </div>
+
+      <!-- Item 8 -->
+      <div class="portfolio-item" data-category="everyday">
+        <div class="portfolio-img" style="min-height:200px;background:linear-gradient(135deg,#e8e0c8,#d0c098,#b8a078);font-size:4rem;">🎨</div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-caption">
+            <h6>Printed Georgette</h6>
+            <p>Casual Chic Collection</p>
+          </div>
+        </div>
+        <div class="portfolio-like"><i class="fas fa-heart me-1" style="color:#ff4d6d;"></i> 367</div>
+      </div>
+
+      <!-- Item 9 -->
+      <div class="portfolio-item" data-category="sarees">
+        <div class="portfolio-img" style="min-height:260px;background:linear-gradient(135deg,#e8c8c8,#d09090,#c07070);font-size:4rem;">💫</div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-caption">
+            <h6>Chiffon Elegance</h6>
+            <p>Modern Drape Series</p>
+          </div>
+        </div>
+        <div class="portfolio-like"><i class="fas fa-heart me-1" style="color:#ff4d6d;"></i> 489</div>
+      </div>
+
+      <!-- Item 10 -->
+      <div class="portfolio-item" data-category="festive">
+        <div class="portfolio-img" style="min-height:230px;background:linear-gradient(135deg,#c8e8e0,#90d0c0,#70b8a8);font-size:4rem;">🌸</div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-caption">
+            <h6>Pastel Collection</h6>
+            <p>Spring-Summer 2024</p>
+          </div>
+        </div>
+        <div class="portfolio-like"><i class="fas fa-heart me-1" style="color:#ff4d6d;"></i> 603</div>
+      </div>
+
+    </div><!-- /portfolio-grid -->
+
+    <!-- Upload note -->
+    <div class="text-center mt-5" data-aos="fade-up">
+      <div style="display:inline-block;background:rgba(138,139,74,0.08);border:1px dashed rgba(138,139,74,0.3);border-radius:14px;padding:18px 32px;">
+        <i class="fas fa-cloud-upload-alt me-2" style="color:var(--accent);"></i>
+        <span style="font-size:0.84rem;color:var(--mid);">Replace emoji placeholders with your actual client images in <code style="color:var(--accent);">assets/images/portfolio/</code></span>
+      </div>
+    </div>
+
+  </div><!-- /container -->
+</section>
+
+<!-- ============================================================ -->
+<!--  4. REELS SECTION                                            -->
+<!-- ============================================================ -->
+<section id="reels">
+  <div class="container position-relative" style="z-index:1;">
+
+    <div class="row mb-5 align-items-end">
+      <div class="col-lg-6">
+        <div class="section-eyebrow" data-aos="fade-right">Video Content</div>
+        <h2 class="section-title" data-aos="fade-right" data-aos-delay="80">
+          Reel <em>Showcase</em>
+        </h2>
+        <p class="section-subtitle" data-aos="fade-right" data-aos-delay="140">
+          Short-form video content crafted to showcase the elegance of Paneri Sarees — designed for maximum engagement and reach.
+        </p>
+      </div>
+      <div class="col-lg-4 offset-lg-2 text-lg-end" data-aos="fade-left">
+        <!-- Swiper nav -->
+        <div class="d-inline-flex gap-3 mt-3">
+          <button class="reels-prev" style="width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);color:rgba(255,255,255,0.6);cursor:pointer;transition:all 0.3s;">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <button class="reels-next" style="width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);color:rgba(255,255,255,0.6);cursor:pointer;transition:all 0.3s;">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Swiper Reels -->
+    <div class="swiper reels-swiper" data-aos="fade-up">
+      <div class="swiper-wrapper">
+
+        <!-- Reel 1 -->
+        <div class="swiper-slide">
+          <div class="reel-card">
+            <div class="reel-bg" style="background:linear-gradient(160deg,#1a0e06,#0d0906,#1e1408);">🥻</div>
+            <div class="reel-overlay"></div>
+            <div class="reel-tags">
+              <div class="reel-tag">TRENDING</div>
+            </div>
+            <div class="reel-play-btn"><i class="fas fa-play" style="margin-left:3px;"></i></div>
+            <div class="reel-info">
+              <div class="reel-title">Pure Silk Banarasi — Festive Look</div>
+              <div class="reel-meta">
+                <span><i class="fas fa-eye"></i> 18.4K</span>
+                <span><i class="fas fa-heart"></i> 1.2K</span>
+                <span><i class="fas fa-share"></i> 284</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reel 2 -->
+        <div class="swiper-slide">
+          <div class="reel-card">
+            <div class="reel-bg" style="background:linear-gradient(160deg,#06061a,#04040e,#0a0a1e);">✨</div>
+            <div class="reel-overlay"></div>
+            <div class="reel-tags">
+              <div class="reel-tag">VIRAL</div>
+            </div>
+            <div class="reel-play-btn"><i class="fas fa-play" style="margin-left:3px;"></i></div>
+            <div class="reel-info">
+              <div class="reel-title">Navratri Chaniya Choli Draping</div>
+              <div class="reel-meta">
+                <span><i class="fas fa-eye"></i> 22.7K</span>
+                <span><i class="fas fa-heart"></i> 1.8K</span>
+                <span><i class="fas fa-share"></i> 412</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reel 3 -->
+        <div class="swiper-slide">
+          <div class="reel-card">
+            <div class="reel-bg" style="background:linear-gradient(160deg,#1a0612,#0e0408,#1a0e14);">💎</div>
+            <div class="reel-overlay"></div>
+            <div class="reel-tags">
+              <div class="reel-tag">NEW</div>
+            </div>
+            <div class="reel-play-btn"><i class="fas fa-play" style="margin-left:3px;"></i></div>
+            <div class="reel-info">
+              <div class="reel-title">Bridal Collection Reveal 2024</div>
+              <div class="reel-meta">
+                <span><i class="fas fa-eye"></i> 7.2K</span>
+                <span><i class="fas fa-heart"></i> 643</span>
+                <span><i class="fas fa-share"></i> 98</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /swiper-wrapper -->
+      <div class="swiper-pagination mt-4" style="position:relative;bottom:auto;margin-top:24px;"></div>
+    </div><!-- /swiper -->
+
+    <!-- Upload note -->
+    <div class="text-center mt-5" data-aos="fade-up">
+      <div style="display:inline-block;background:rgba(255,255,255,0.04);border:1px dashed rgba(255,255,255,0.12);border-radius:14px;padding:18px 32px;">
+        <i class="fas fa-film me-2" style="color:var(--accent-light);"></i>
+        <span style="font-size:0.84rem;color:rgba(255,255,255,0.35);">Replace reel cards with <code style="color:var(--accent-light);">&lt;video&gt;</code> tags linked to <code style="color:var(--accent-light);">assets/videos/</code></span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!--  5. CONTENT STRATEGY SECTION                                  -->
+<!-- ============================================================ -->
+<section id="strategy">
+  <div class="container">
+
+    <div class="row mb-5">
+      <div class="col-lg-6">
+        <div class="section-eyebrow" data-aos="fade-right">Content Strategy</div>
+        <h2 class="section-title" data-aos="fade-right" data-aos-delay="80">
+          Social Media <em>Playbook</em>
+        </h2>
+        <p class="section-subtitle" data-aos="fade-right" data-aos-delay="140">
+          A strategic content framework designed specifically for Paneri Sarees — hooks that stop the scroll, captions that convert, and ideas that inspire.
+        </p>
+      </div>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Hooks -->
+      <div class="col-md-6 col-lg-4 stagger-child" data-aos="fade-up">
+        <div class="content-card">
+          <div class="content-card-icon"><i class="fas fa-fishing-rod fa-hook" style="font-size:1.4rem;">🎣</i></div>
+          <h5>Scroll-Stopping Hooks</h5>
+          <p>The first 3 seconds determine everything. We craft hooks that trigger curiosity and stop the scroll instantly.</p>
+          <div class="content-example-box">
+            <strong>Example Hook</strong>
+            "This saree took 3 days to weave... but will take your breath away in 3 seconds. 👇"
+          </div>
+        </div>
+      </div>
+
+      <!-- Captions -->
+      <div class="col-md-6 col-lg-4 stagger-child" data-aos="fade-up" data-aos-delay="100">
+        <div class="content-card">
+          <div class="content-card-icon"><i class="fas fa-pen-fancy"></i></div>
+          <h5>Conversion Captions</h5>
+          <p>Storytelling captions that build emotional connection and drive DMs, saves, and purchases.</p>
+          <div class="content-example-box">
+            <strong>Example Caption</strong>
+            "She wore it to her daughter's school farewell. She was mistaken for the bride. 🥻✨ — Paneri Sarees, Porbandar."
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Examples -->
+      <div class="col-md-6 col-lg-4 stagger-child" data-aos="fade-up" data-aos-delay="200">
+        <div class="content-card">
+          <div class="content-card-icon"><i class="fas fa-bullhorn"></i></div>
+          <h5>Powerful CTAs</h5>
+          <p>Action-driven call-to-actions that convert viewers into buyers — no aggressive sales tactics, just authentic nudges.</p>
+          <div class="content-example-box">
+            <strong>CTA Examples</strong>
+            "💬 Drop your size in the comments to reserve yours."<br>
+            "👆 Link in bio for the full collection."<br>
+            "📲 DM 'SAREE' to see pricing."
+          </div>
+        </div>
+      </div>
+
+      <!-- Content Pillars -->
+      <div class="col-md-6 col-lg-4 stagger-child" data-aos="fade-up" data-aos-delay="100">
+        <div class="content-card">
+          <div class="content-card-icon"><i class="fas fa-layer-group"></i></div>
+          <h5>Content Pillars</h5>
+          <p>A strategic mix of post types to maintain variety, grow engagement, and attract new followers consistently.</p>
+          <div class="content-example-box">
+            <strong>Pillar Mix</strong>
+            🎬 40% Reels (viral reach) · 📸 30% Product Posts · 💬 20% Stories · 📊 10% Carousel
+          </div>
+        </div>
+      </div>
+
+      <!-- Carousel Ideas -->
+      <div class="col-md-6 col-lg-4 stagger-child" data-aos="fade-up" data-aos-delay="200">
+        <div class="content-card">
+          <div class="content-card-icon"><i class="fas fa-images"></i></div>
+          <h5>Carousel Concepts</h5>
+          <p>High-save carousel posts that educate, inspire, and build authority for the Paneri Sarees brand.</p>
+          <div class="content-example-box">
+            <strong>Carousel Idea</strong>
+            "5 Ways to Style One Saree for 5 Different Occasions 🥻" — Slide 1 grabs, Slides 2-5 educate, Last slide converts.
+          </div>
+        </div>
+      </div>
+
+      <!-- Hashtag Strategy -->
+      <div class="col-md-6 col-lg-4 stagger-child" data-aos="fade-up" data-aos-delay="300">
+        <div class="content-card">
+          <div class="content-card-icon"><i class="fas fa-hashtag"></i></div>
+          <h5>Hashtag Strategy</h5>
+          <p>Data-driven hashtag mix combining niche, local, and trending tags for maximum organic reach.</p>
+          <div class="content-example-box">
+            <strong>Sample Tags</strong>
+            #PaneriSarees #SareeLovers #EthnicFashion #LuxurySaree #IndianWear #Porbandar #Saree #SareeNotSorry #DesiGirl #SareeOfTheDay
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+  </div><!-- /container -->
+</section>
+
+<!-- ============================================================ -->
+<!--  6. CLIENT INSIGHTS SECTION                                   -->
+<!-- ============================================================ -->
+<section id="insights">
+  <div class="container position-relative" style="z-index:1;">
+
+    <div class="row mb-5 align-items-end">
+      <div class="col-lg-6">
+        <div class="section-eyebrow" data-aos="fade-right">Analytics Dashboard</div>
+        <h2 class="section-title" data-aos="fade-right" data-aos-delay="80">
+          Client <em>Insights</em> &amp; Growth
+        </h2>
+        <p class="section-subtitle" data-aos="fade-right" data-aos-delay="140">
+          Real numbers. Measurable results. See how strategic social media management is transforming Paneri Sarees' digital presence.
+        </p>
+      </div>
+      <div class="col-lg-4 offset-lg-2 text-lg-end" data-aos="fade-left">
+        <div class="badge-accent mb-2">📊 Live Analytics</div>
+        <div style="font-size:0.8rem;color:rgba(255,255,255,0.35);">Data updated monthly</div>
+      </div>
+    </div>
+
+    <!-- Stat Cards Row -->
+    <div class="row g-3 mb-5">
+      <div class="col-6 col-md-3" data-aos="fade-up">
+        <div class="insight-stat-card">
+          <div class="insight-count" data-count="4.3" data-suffix="K+">0</div>
+          <div class="insight-lbl">Total Followers</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="80">
+        <div class="insight-stat-card">
+          <div class="insight-count">12<span>K+</span></div>
+          <div class="insight-lbl">Monthly Reach</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="160">
+        <div class="insight-stat-card">
+          <div class="insight-count">6.2<span>%</span></div>
+          <div class="insight-lbl">Engagement Rate</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="240">
+        <div class="insight-stat-card">
+          <div class="insight-count">48<span>K+</span></div>
+          <div class="insight-lbl">Reel Views</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Progress Bars -->
+      <div class="col-lg-5" data-aos="fade-right">
+        <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:32px;">
+          <h5 style="font-family:'Montserrat',sans-serif;font-weight:700;color:#fff;font-size:1rem;margin-bottom:28px;">
+            <i class="fas fa-chart-bar me-2" style="color:var(--accent-light);"></i> Platform Performance
+          </h5>
+
+          <div class="progress-row">
+            <div class="progress-row-label"><span>Instagram Reach</span><span style="color:var(--accent-light);">87%</span></div>
+            <div class="progress-bar-track"><div class="progress-bar-fill" data-width="87%"></div></div>
+          </div>
+          <div class="progress-row">
+            <div class="progress-row-label"><span>Story Views</span><span style="color:var(--accent-light);">74%</span></div>
+            <div class="progress-bar-track"><div class="progress-bar-fill" data-width="74%"></div></div>
+          </div>
+          <div class="progress-row">
+            <div class="progress-row-label"><span>Reel Performance</span><span style="color:var(--accent-light);">91%</span></div>
+            <div class="progress-bar-track"><div class="progress-bar-fill" data-width="91%"></div></div>
+          </div>
+          <div class="progress-row">
+            <div class="progress-row-label"><span>Profile Visits</span><span style="color:var(--accent-light);">68%</span></div>
+            <div class="progress-bar-track"><div class="progress-bar-fill" data-width="68%"></div></div>
+          </div>
+          <div class="progress-row">
+            <div class="progress-row-label"><span>Link in Bio Clicks</span><span style="color:var(--accent-light);">52%</span></div>
+            <div class="progress-bar-track"><div class="progress-bar-fill" data-width="52%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Services & Growth -->
+      <div class="col-lg-7" data-aos="fade-left">
+        <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:20px;padding:32px;margin-bottom:20px;">
+          <h5 style="font-family:'Montserrat',sans-serif;font-weight:700;color:#fff;font-size:1rem;margin-bottom:22px;">
+            <i class="fas fa-concierge-bell me-2" style="color:var(--accent-light);"></i> Services Provided
+          </h5>
+          <div class="services-grid">
+            <div class="service-item"><i class="fas fa-camera"></i><span>Content Creation & Styling</span></div>
+            <div class="service-item"><i class="fas fa-edit"></i><span>Caption Copywriting</span></div>
+            <div class="service-item"><i class="fas fa-calendar-alt"></i><span>Content Calendar Planning</span></div>
+            <div class="service-item"><i class="fas fa-chart-line"></i><span>Analytics & Reporting</span></div>
+            <div class="service-item"><i class="fas fa-hashtag"></i><span>Hashtag Research</span></div>
+            <div class="service-item"><i class="fas fa-video"></i><span>Reel Strategy & Editing</span></div>
+            <div class="service-item"><i class="fas fa-comments"></i><span>Community Management</span></div>
+            <div class="service-item"><i class="fas fa-bullseye"></i><span>Brand Voice Development</span></div>
+          </div>
+        </div>
+
+        <!-- Before/After -->
+        <div class="before-after-card">
+          <h5><i class="fas fa-exchange-alt me-2" style="color:var(--accent-light);"></i> Before vs After Results</h5>
+          <div class="ba-row">
+            <div class="ba-label">Followers</div>
+            <div class="ba-bars">
+              <div class="ba-before-bar"><div class="ba-before-fill" style="width:30%;"></div></div>
+              <div class="ba-before-bar"><div class="ba-after-fill" style="width:88%;transition:width 1.5s 0.5s;"></div></div>
+            </div>
+            <div style="font-size:0.72rem;color:rgba(255,255,255,0.35);padding-top:2px;min-width:100px;">1.2K → 4.3K+</div>
+          </div>
+          <div class="ba-row">
+            <div class="ba-label">Engagement</div>
+            <div class="ba-bars">
+              <div class="ba-before-bar"><div class="ba-before-fill" style="width:20%;"></div></div>
+              <div class="ba-before-bar"><div class="ba-after-fill" style="width:62%;transition:width 1.5s 0.7s;"></div></div>
+            </div>
+            <div style="font-size:0.72rem;color:rgba(255,255,255,0.35);padding-top:2px;min-width:100px;">1.8% → 6.2%</div>
+          </div>
+          <div class="ba-row">
+            <div class="ba-label">Reach</div>
+            <div class="ba-bars">
+              <div class="ba-before-bar"><div class="ba-before-fill" style="width:15%;"></div></div>
+              <div class="ba-before-bar"><div class="ba-after-fill" style="width:75%;transition:width 1.5s 0.9s;"></div></div>
+            </div>
+            <div style="font-size:0.72rem;color:rgba(255,255,255,0.35);padding-top:2px;min-width:100px;">3K → 12K+</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+  </div><!-- /container -->
+</section>
+
+<!-- ============================================================ -->
+<!--  7. CONTACT SECTION                                           -->
+<!-- ============================================================ -->
+<section id="contact">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <div class="section-eyebrow d-inline-flex" data-aos="fade-up">Get In Touch</div>
+      <h2 class="section-title text-center" data-aos="fade-up" data-aos-delay="80">
+        Let's <em>Grow</em> Your Brand
+      </h2>
+      <p class="section-subtitle mx-auto text-center" data-aos="fade-up" data-aos-delay="140">
+        Ready to transform your Instagram presence? Let's craft a strategy that makes your brand impossible to ignore.
+      </p>
+    </div>
+
+    <div class="contact-wrap" data-aos="fade-up" data-aos-delay="80">
+      <div class="row g-0">
+
+        <!-- Left Panel -->
+        <div class="col-lg-5">
+          <div class="contact-left h-100">
+            <h3>Ready to <em>scale</em> on Instagram?</h3>
+            <p>Join brands that trust @socialwithamin for authentic, strategic, and result-driven social media management.</p>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <div class="contact-info-label">WhatsApp</div>
+                <a href="https://wa.me/919876543210" class="contact-info-text" target="_blank">+91 98765 43210</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fab fa-instagram"></i></div>
+              <div>
+                <div class="contact-info-label">Instagram</div>
+                <a href="https://www.instagram.com/paneri_sarees_porbandar/" target="_blank" class="contact-info-text">@paneri_sarees_porbandar</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <div class="contact-info-label">Email</div>
+                <a href="mailto:socialwithamin@gmail.com" class="contact-info-text">socialwithamin@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <div class="contact-info-label">Location</div>
+                <p class="contact-info-text">Porbandar, Gujarat, India</p>
+              </div>
+            </div>
+
+            <div class="contact-btns">
+              <a href="https://wa.me/919876543210?text=Hi!%20I%20want%20social%20media%20management%20for%20my%20brand." target="_blank" class="btn-whatsapp">
+                <i class="fab fa-whatsapp fa-lg"></i>
+                <div><div style="font-size:0.68rem;opacity:0.75;">Chat with us on</div>WhatsApp</div>
+              </a>
+              <a href="https://www.instagram.com/paneri_sarees_porbandar/" target="_blank" class="btn-instagram">
+                <i class="fab fa-instagram fa-lg"></i>
+                <div><div style="font-size:0.68rem;opacity:0.75;">Visit on</div>Instagram</div>
+              </a>
+            </div>
+
+            <!-- Map placeholder -->
+            <div class="map-placeholder">
+              <i class="fas fa-map-marked-alt"></i>
+              <span>Porbandar, Gujarat — 360575</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Panel — Contact Form -->
+        <div class="col-lg-7">
+          <div class="contact-right">
+            <h4>Send a Message</h4>
+            <form id="contact-form" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" style="font-size:0.78rem;font-weight:600;color:var(--mid);text-transform:uppercase;letter-spacing:0.06em;">Your Name</label>
+                  <input type="text" class="form-control" placeholder="Enter your name" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" style="font-size:0.78rem;font-weight:600;color:var(--mid);text-transform:uppercase;letter-spacing:0.06em;">Phone / WhatsApp</label>
+                  <input type="tel" class="form-control" placeholder="+91 00000 00000">
+                </div>
+                <div class="col-12">
+                  <label class="form-label" style="font-size:0.78rem;font-weight:600;color:var(--mid);text-transform:uppercase;letter-spacing:0.06em;">Email Address</label>
+                  <input type="email" class="form-control" placeholder="your@email.com" required>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" style="font-size:0.78rem;font-weight:600;color:var(--mid);text-transform:uppercase;letter-spacing:0.06em;">Instagram Username</label>
+                  <input type="text" class="form-control" placeholder="@yourbrand">
+                </div>
+                <div class="col-12">
+                  <label class="form-label" style="font-size:0.78rem;font-weight:600;color:var(--mid);text-transform:uppercase;letter-spacing:0.06em;">Your Message</label>
+                  <textarea class="form-control" rows="5" placeholder="Tell us about your brand, goals, and what you're looking for..." required></textarea>
+                </div>
+                <div class="col-12 mt-2">
+                  <button type="submit" class="btn-submit">
+                    <i class="fas fa-paper-plane me-2"></i> Send Message
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+    </div><!-- /contact-wrap -->
+
+  </div><!-- /container -->
+</section>
+
+<!-- ============================================================ -->
+<!--  8. FOOTER                                                    -->
+<!-- ============================================================ -->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- Brand -->
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-brand">@<span>socialwith</span>amin</div>
+        <div class="footer-tagline">
+          Premium social media management for luxury ethnic fashion brands. Crafting digital stories that sell.
+        </div>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/paneri_sarees_porbandar/" target="_blank" class="footer-social-icon" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/919876543210" target="_blank" class="footer-social-icon" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+          <a href="mailto:socialwithamin@gmail.com" class="footer-social-icon" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="#" class="footer-social-icon" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-lg-2 col-md-3 col-6">
+        <div class="footer-heading">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#reels">Reels</a></li>
+          <li><a href="#strategy">Strategy</a></li>
+          <li><a href="#insights">Insights</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Client Links -->
+      <div class="col-lg-3 col-md-3 col-6">
+        <div class="footer-heading">Client</div>
+        <ul class="footer-links">
+          <li><a href="https://www.instagram.com/paneri_sarees_porbandar/" target="_blank">Paneri Sarees IG</a></li>
+          <li><a href="#profile-showcase">Profile Showcase</a></li>
+          <li><a href="#insights">Analytics</a></li>
+          <li><a href="#contact">Book Service</a></li>
+        </ul>
+      </div>
+
+      <!-- Client Card -->
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-heading">Featured Client</div>
+        <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:14px;padding:18px;">
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
+            <div style="width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);padding:2px;flex-shrink:0;">
+              <div style="width:100%;height:100%;border-radius:50%;background:#1a1a10;display:flex;align-items:center;justify-content:center;font-size:1rem;">🧣</div>
+            </div>
+            <div>
+              <div style="font-family:'Montserrat',sans-serif;font-weight:700;color:#fff;font-size:0.82rem;">Paneri Sarees</div>
+              <div style="font-size:0.7rem;color:var(--accent-light);">@paneri_sarees_porbandar</div>
+            </div>
+          </div>
+          <a href="https://www.instagram.com/paneri_sarees_porbandar/" target="_blank"
+             style="display:block;background:rgba(138,139,74,0.15);border:1px solid rgba(138,139,74,0.25);border-radius:8px;padding:8px;text-align:center;font-size:0.75rem;color:var(--accent-light);text-decoration:none;transition:all 0.3s;">
+            <i class="fab fa-instagram me-1"></i> Visit Instagram
+          </a>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+
+    <hr class="footer-divider">
+
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        © 2024 <span>@socialwithamin</span>. All rights reserved. Portfolio for @paneri_sarees_porbandar
+      </div>
+      <div class="footer-made-by">
+        Crafted with ♥ by <a href="#">@socialwithamin</a>
+      </div>
+    </div>
+
+  </div><!-- /container -->
+</footer>
+
+<!-- ============================================================ -->
+<!--  SCRIPTS                                                      -->
+<!-- ============================================================ -->
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<!-- Custom JS Files -->
+<script src="assets/js/particles.js"></script>
+<script src="assets/js/animations.js"></script>
+<script src="assets/js/slider.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
